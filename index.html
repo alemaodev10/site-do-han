@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja dos Amigos 😂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="banner">
+    <img src="img/banner.jpg" alt="Banner">
+    <div class="banner-texto">
+        <h1>Loja dos Amigos 😂</h1>
+        <p>Promoção limitada!</p>
+    </div>
+</div>
+
+<div class="produtos">
+    <div class="card">
+        <img src="img/amigo1.jpg">
+        <h2>VINI DO MACACO</h2>
+        <p class="preco">R$ 0,61</p>
+        <button onclick="abrirPagamento('VINI DO MACACO', '0,61')">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="img/amigo2.jpg">
+        <h2>ALEMAO</h2>
+        <p class="preco">R$ 0,62</p>
+        <button onclick="abrirPagamento('ALEMAO', '0,62')">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="img/amigo3.jpg">
+        <h2>GORDO DA PREDINHA</h2>
+        <p class="preco">R$ 0,63</p>
+        <button onclick="abrirPagamento('GORDO DA PREDINHA', '0,63')">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="img/amigo4.jpg">
+        <h2>CARGUI</h2>
+        <p class="preco">R$ 0,64</p>
+        <button onclick="abrirPagamento('CARGUI', '0,64')">Comprar</button>
+    </div>
+</div>
+
+<div id="modalPagamento" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal()">&times;</span>
+        <h2>Finalizar Pagamento</h2>
+        <p id="infoProduto" style="font-weight: bold; margin-bottom: 5px;"></p>
+        <p class="preco-modal" id="valorProduto"></p>
+        
+        <div class="pix-box">
+            <p><strong>Pague via PIX</strong></p>
+            <img src="img/pix.jpeg" alt="QR Code Pix" class="qr-code">
+            
+            <p style="font-size: 14px; margin-top: 10px;">Chave Pix (CPF):</p>
+            <input type="text" value="154.471.429.70" id="chavePix" readonly>
+            <button class="btn-copiar" onclick="copiarPix()">Copiar Chave Pix</button>
+        </div>
+        <p style="font-size: 12px; color: #666; margin-top: 15px;">Pague no app do banco e envie o print!</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
